@@ -1,0 +1,10 @@
+name: CustomPotions
+version: 1.0
+main: com.custompotions.CustomPotionsPlugin
+api-version: '1.21'
+commands:
+  potion:
+    description: Custom potion management command
+    permission: custompotions.admin
+    permission-message: You do not have permission to use this command.
+    usage: /potion <give|gui|help>

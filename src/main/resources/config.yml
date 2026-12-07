@@ -1,0 +1,73 @@
+# CustomPotions Configuration
+# 7 Custom Potions with customized names, colors, and lore descriptions.
+
+potions:
+  levitation:
+    name: "Potion of Levitation"
+    color: "aqua"
+    lore:
+      - "Food & Drinks"
+      - "Levitation (00:10)"
+      - ""
+      - "When Applied:"
+      - "+ Causes upward levitation"
+
+  glowing:
+    name: "Potion of Glowing"
+    color: "aqua"
+    lore:
+      - "Food & Drinks"
+      - "Glowing (00:15)"
+      - ""
+      - "When Applied:"
+      - "+ Reveals entities through blocks"
+
+  haste:
+    name: "Potion of Haste"
+    color: "aqua"
+    lore:
+      - "Food & Drinks"
+      - "Haste II (00:30)"
+      - ""
+      - "When Applied:"
+      - "+40% Mining & Attack Speed"
+
+  mining_fatigue:
+    name: "Potion of Mining Fatigue"
+    color: "aqua"
+    lore:
+      - "Food & Drinks"
+      - "Mining Fatigue III (00:15)"
+      - ""
+      - "When Applied:"
+      - "-90% Mining Speed"
+
+  absorption:
+    name: "Potion of Absorption"
+    color: "aqua"
+    lore:
+      - "Food & Drinks"
+      - "Absorption II (01:00)"
+      - ""
+      - "When Applied:"
+      - "+4 Golden Absorption Hearts"
+
+  saturation:
+    name: "Potion of Saturation"
+    color: "aqua"
+    lore:
+      - "Food & Drinks"
+      - "Saturation (Instant)"
+      - ""
+      - "When Applied:"
+      - "+ Instantly restores hunger"
+
+  instant_damage:
+    name: "Potion of Instant Damage"
+    color: "red"
+    lore:
+      - "Food & Drinks"
+      - "Instant Damage IV (Instant)"
+      - ""
+      - "When Applied:"
+      - "- Deals massive instant damage"
